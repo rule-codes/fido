@@ -19,7 +19,7 @@ let package = Package(
             name: "FIDO"
         ),
         .testTarget(
-            name: "OpenID Tests",
+            name: "FIDO Tests",
             dependencies: [.target(name: "FIDO")]
         ),
     ],
