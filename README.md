@@ -1,28 +1,7 @@
 # fido
 
-Shared namespace for the specifications of the FIDO Alliance.
+Shared root namespace for the specifications of the FIDO Alliance. It declares `FIDO` and nothing else; a package named `fido-x` extends it with `FIDO.X`.
 
-Class: standard.
+## Laws
 
-## Install
-
-- `.package(url: "https://github.com/rule-codes/fido", branch: "main")`
-- `.product(name: "FIDO", package: "fido")`
-
-## Products
-
-- `FIDO` (library)
-
-## Platforms
-
-- macOS 27
-- iOS 27
-- tvOS 27
-- watchOS 27
-- visionOS 27
-
-## Interface
-
-### FIDO
-
-- `FIDO` (enum)
+- `FIDO` is an uninhabited namespace. A package named `fido-x` declares `FIDO.X` beneath it and depends on this package.
